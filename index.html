@@ -715,7 +715,7 @@ footer{padding:60px 0 32px;background:var(--text-dark);color:rgba(255,255,255,.7
 <!-- EXIT INTENT POPUP -->
 <div class="popup-overlay" id="exitPopup">
 <div class="popup">
-  <button class="popup-close" onclick="document.getElementById('exitPopup').classList.remove('active')">&times;</button>
+  <button class="popup-close" aria-label="Close popup" onclick="document.getElementById('exitPopup').classList.remove('active')">&times;</button>
   <h3>Before You Go</h3>
   <p>Questions about classes or registration? Give us a call and our staff will help you find the perfect fit.</p>
   <a href="tel:5407201801" class="popup-btn">Call (540) 720-1801</a>
@@ -735,7 +735,7 @@ footer{padding:60px 0 32px;background:var(--text-dark);color:rgba(255,255,255,.7
     canvas.width = canvas.offsetWidth * (window.devicePixelRatio > 1 ? 2 : 1);
     canvas.height = canvas.offsetHeight * (window.devicePixelRatio > 1 ? 2 : 1);
   }
-  resizeCanvas();
+  requestAnimationFrame(resizeCanvas);
   window.addEventListener('resize', resizeCanvas);
 
   let animId;
