@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Barton & Williams School of Dance | Stafford, VA - Ballet, Jazz, Hip Hop & More Since 1989</title>
+<meta name="description" content="Stafford County's longest-running dance studio since 1989. Ballet, jazz, hip hop, contemporary, tap, tumbling and more for ages 3 to adult. Register today.">
+<meta property="og:title" content="Barton & Williams School of Dance | Stafford, VA">
+<meta property="og:description" content="Quality dance instruction in a caring atmosphere since 1989. Ballet, jazz, hip hop, contemporary, tap and more for ages 3 to adult.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://kalnyesgrowth.github.io/barton-williams/">
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://api.fontshare.com/v2/css?f[]=zodiak@400,500,600,700&f[]=general-sans@400,500,600,700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html,body{overflow-x:hidden;max-width:100vw}
+:root{
+  --font-heading:'Zodiak',serif;
+  --font-body:'General Sans',sans-serif;
+  --text-xs:0.694rem;--text-sm:0.833rem;--text-base:1rem;--text-lg:1.2rem;
+  --text-xl:1.44rem;--text-2xl:1.728rem;--text-3xl:2.074rem;--text-4xl:2.488rem;--text-5xl:2.986rem;
+  --bg-cream:#FAF8F5;--bg-linen:#F0EDE8;--bg-stone:#E5E0D9;
+  --wine:#7B2D5F;--wine-light:#9B4D7F;--wine-dark:#5A1A44;
+  --gold:#C4A35A;--gold-light:#D4B96A;
+  --text-dark:#1E1820;--text-body:#3A3236;--text-muted:#7A6F75;
+  --white:#FFFFFF;--radius:10px;
+}
+body{font-family:var(--font-body);font-size:var(--text-base);line-height:1.7;color:var(--text-body);background:var(--bg-cream)}
+h1,h2,h3,h4{font-family:var(--font-heading);color:var(--text-dark);line-height:1.15;font-weight:600}
+h1{font-size:clamp(2.2rem,5vw,var(--text-5xl))}
+h2{font-size:clamp(1.6rem,4vw,var(--text-4xl))}
+h3{font-size:clamp(1.2rem,3vw,var(--text-3xl))}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;height:auto;display:block}
+.section-label{font-family:var(--font-body);font-size:var(--text-xs);font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--wine)}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+
+/* ===== NAV ===== */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:transparent;transition:background .3s}
+nav.scrolled{background:rgba(30,24,32,.95)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between}
+.nav-logo{font-family:var(--font-heading);font-size:var(--text-xl);font-weight:600;color:var(--white);white-space:nowrap}
+.nav-links{display:flex;align-items:center;gap:28px}
+.nav-links a{color:rgba(255,255,255,.85);font-size:var(--text-sm);font-weight:500;transition:color .2s}
+.nav-links a:hover{color:var(--white)}
+.nav-phone{color:var(--white);font-weight:600;font-size:var(--text-sm);white-space:nowrap}
+.nav-cta{border:1.5px solid rgba(255,255,255,.6);color:var(--white);padding:8px 20px;border-radius:var(--radius);font-size:var(--text-sm);font-weight:600;transition:all .2s;white-space:nowrap}
+.nav-cta:hover{background:var(--white);color:var(--text-dark)}
+.nav-mobile-toggle{display:none;background:none;border:none;cursor:pointer;padding:4px}
+.nav-mobile-toggle span{display:block;width:24px;height:2px;background:var(--white);margin:5px 0;transition:.3s}
+@media(max-width:768px){
+  .nav-links{display:none}.nav-phone{display:none}
+  .nav-mobile-toggle{display:block}
+  .nav-links.open{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:rgba(30,24,32,.97);padding:20px 24px;gap:16px}
+  .nav-links.open a{font-size:var(--text-base);padding:8px 0}
+}
+
+/* ===== HERO ===== */
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.hero-video-container{position:absolute;inset:0;z-index:0}
+.hero-video-container canvas{width:100%;height:100%;object-fit:cover}
+.hero-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(30,24,32,.55) 0%,rgba(30,24,32,.75) 100%)}
+.hero-content{position:relative;z-index:2;text-align:center;padding:0 24px;max-width:800px}
+.hero-badge{display:inline-block;background:rgba(196,163,90,.15);padding:6px 18px;border-radius:100px;font-size:var(--text-xs);font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--gold-light);margin-bottom:20px}
+.hero h1{color:var(--white);margin-bottom:8px}
+.hero-subtitle{font-family:var(--font-heading);font-size:clamp(1rem,2.5vw,var(--text-2xl));color:rgba(255,255,255,.8);font-weight:400;letter-spacing:.06em;margin-bottom:24px}
+.hero-cta{display:inline-block;border:1.5px solid rgba(255,255,255,.6);color:var(--white);padding:14px 36px;border-radius:var(--radius);font-size:var(--text-base);font-weight:600;transition:all .25s;letter-spacing:.02em}
+.hero-cta:hover{background:var(--white);color:var(--text-dark)}
+
+/* ===== CLASSES ===== */
+.classes{padding:100px 0;background:var(--bg-cream)}
+.classes-header{text-align:center;margin-bottom:60px}
+.classes-header p{max-width:640px;margin:16px auto 0;color:var(--text-muted)}
+.classes-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.class-card{border-radius:var(--radius);overflow:hidden;background:var(--white);box-shadow:0 2px 16px rgba(30,24,32,.06);transition:transform .25s,box-shadow .25s}
+.class-card:hover{transform:translateY(-4px);box-shadow:0 8px 32px rgba(30,24,32,.1)}
+.class-card-img{height:200px;overflow:hidden}
+.class-card-img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.class-card:hover .class-card-img img{transform:scale(1.05)}
+.class-card-body{padding:20px}
+.class-card-body h3{font-size:var(--text-xl);margin-bottom:6px}
+.class-card-body p{font-size:var(--text-sm);color:var(--text-muted);margin-bottom:12px;line-height:1.5}
+.class-card-price{font-size:var(--text-sm);font-weight:600;color:var(--wine)}
+@media(max-width:1024px){.classes-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.classes-grid{grid-template-columns:1fr}}
+
+/* ===== ABOUT ===== */
+.about{padding:100px 0;background:var(--bg-linen)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.about-img{border-radius:var(--radius);overflow:hidden;height:480px}
+.about-img img{width:100%;height:100%;object-fit:cover}
+.about-text .section-label{margin-bottom:12px;display:block}
+.about-text h2{margin-bottom:20px}
+.about-text p{margin-bottom:16px;color:var(--text-body)}
+.about-text p strong{color:var(--text-dark)}
+@media(max-width:768px){
+  .about-grid{grid-template-columns:1fr;gap:32px}
+  .about-img{height:320px}
+}
+
+/* ===== ALUMNI ===== */
+.alumni{padding:80px 0;background:var(--wine-dark);color:var(--white);text-align:center;position:relative;overflow:hidden}
+.alumni::before{content:'';position:absolute;inset:0;background:url('https://images.pexels.com/photos/358010/pexels-photo-358010.jpeg?auto=compress&cs=tinysrgb&w=1920&h=800&dpr=1') center/cover no-repeat;opacity:.1}
+.alumni .container{position:relative;z-index:1}
+.alumni .section-label{color:var(--gold-light);margin-bottom:12px;display:block}
+.alumni h2{color:var(--white);margin-bottom:16px}
+.alumni-subtitle{color:rgba(255,255,255,.75);max-width:700px;margin:0 auto 40px}
+.alumni-logos{display:flex;flex-wrap:wrap;justify-content:center;gap:32px 48px}
+.alumni-item{display:flex;flex-direction:column;align-items:center;gap:8px}
+.alumni-icon{width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,.1);display:flex;align-items:center;justify-content:center}
+.alumni-icon svg{width:24px;height:24px;fill:var(--gold-light)}
+.alumni-name{font-size:var(--text-sm);font-weight:600;color:rgba(255,255,255,.9)}
+@media(max-width:520px){.alumni-logos{gap:24px 32px}}
+
+/* ===== PROCESS ===== */
+.process{padding:100px 0;background:var(--bg-cream)}
+.process-header{text-align:center;margin-bottom:60px}
+.process-header p{max-width:600px;margin:16px auto 0;color:var(--text-muted)}
+.timeline{position:relative;max-width:700px;margin:0 auto}
+.timeline::before{content:'';position:absolute;left:28px;top:0;bottom:0;width:2px;background:var(--bg-stone);transition:background .3s}
+.timeline-line{position:absolute;left:28px;top:0;width:2px;height:0;background:var(--wine);transition:height .1s linear;z-index:1}
+.timeline-item{position:relative;padding-left:72px;padding-bottom:48px}
+.timeline-item:last-child{padding-bottom:0}
+.timeline-dot{position:absolute;left:18px;top:4px;width:22px;height:22px;border-radius:50%;background:var(--bg-stone);border:2px solid var(--bg-stone);display:flex;align-items:center;justify-content:center;z-index:2;transition:all .3s}
+.timeline-dot.active{background:var(--wine);border-color:var(--wine)}
+.timeline-dot span{font-size:var(--text-xs);font-weight:700;color:var(--text-muted);transition:color .3s}
+.timeline-dot.active span{color:var(--white)}
+.timeline-item h3{font-size:var(--text-xl);margin-bottom:6px}
+.timeline-item p{color:var(--text-muted);font-size:var(--text-sm)}
+
+/* ===== GALLERY ===== */
+.gallery{padding:100px 0;background:var(--bg-linen)}
+.gallery-header{text-align:center;margin-bottom:60px}
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.gallery-item{border-radius:var(--radius);overflow:hidden;aspect-ratio:4/3}
+.gallery-item img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
+.gallery-item:hover img{transform:scale(1.05)}
+@media(max-width:768px){.gallery-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:480px){.gallery-grid{grid-template-columns:1fr}}
+
+/* ===== REVIEWS ===== */
+.reviews{padding:100px 0;background:var(--bg-cream)}
+.reviews-header{text-align:center;margin-bottom:60px}
+.reviews-header p{max-width:600px;margin:16px auto 0;color:var(--text-muted)}
+.reviews-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:32px;max-width:900px;margin:0 auto}
+.review-card{background:var(--white);border-radius:var(--radius);padding:32px;box-shadow:0 2px 16px rgba(30,24,32,.05)}
+.review-stars{display:flex;gap:2px;margin-bottom:16px}
+.review-stars svg{width:18px;height:18px;fill:var(--gold)}
+.review-text{font-size:var(--text-sm);color:var(--text-body);line-height:1.7;margin-bottom:20px;font-style:italic}
+.review-author{display:flex;align-items:center;gap:12px}
+.review-avatar{width:40px;height:40px;border-radius:50%;background:var(--bg-linen);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--wine);font-size:var(--text-sm)}
+.review-name{font-weight:600;font-size:var(--text-sm);color:var(--text-dark)}
+.review-source{font-size:var(--text-xs);color:var(--text-muted)}
+.review-cta{text-align:center;margin-top:48px}
+.review-cta a{display:inline-flex;align-items:center;gap:8px;background:var(--white);border:1.5px solid var(--bg-stone);padding:12px 28px;border-radius:var(--radius);font-weight:600;font-size:var(--text-sm);color:var(--text-dark);transition:all .2s}
+.review-cta a:hover{border-color:var(--wine);color:var(--wine)}
+.review-cta a svg{width:20px;height:20px}
+@media(max-width:768px){.reviews-grid{grid-template-columns:1fr}}
+
+/* ===== HOURS ===== */
+.hours{padding:100px 0;background:var(--bg-linen)}
+.hours-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.hours-info h2{margin-bottom:24px}
+.hours-table{width:100%}
+.hours-row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--bg-stone);font-size:var(--text-sm)}
+.hours-row:last-child{border-bottom:none}
+.hours-row.today{background:rgba(123,45,95,.05);margin:0 -12px;padding:12px;border-radius:6px;font-weight:600;color:var(--wine)}
+.hours-day{font-weight:500}
+.hours-contact{margin-top:32px}
+.hours-contact-item{display:flex;align-items:center;gap:10px;margin-bottom:12px;font-size:var(--text-sm)}
+.hours-contact-item svg{width:18px;height:18px;flex-shrink:0;fill:var(--wine)}
+.hours-map{border-radius:var(--radius);overflow:hidden;height:100%;min-height:380px}
+.hours-map iframe{width:100%;height:100%;border:none}
+.hours-map-link{display:block;text-align:center;margin-top:12px;font-size:var(--text-sm);font-weight:600;color:var(--wine)}
+@media(max-width:768px){
+  .hours-grid{grid-template-columns:1fr;gap:40px}
+  .hours-map{min-height:280px}
+}
+
+/* ===== FAQ ===== */
+.faq{padding:100px 0;background:var(--bg-cream)}
+.faq-header{text-align:center;margin-bottom:60px}
+.faq-list{max-width:760px;margin:0 auto}
+.faq-item{border-bottom:1px solid var(--bg-stone)}
+.faq-item summary{padding:20px 0;font-family:var(--font-heading);font-size:var(--text-lg);font-weight:600;color:var(--text-dark);cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.faq-item summary::after{content:'+';font-size:var(--text-xl);color:var(--wine);transition:transform .2s;flex-shrink:0}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-item p{padding:0 0 20px;color:var(--text-muted);font-size:var(--text-sm);line-height:1.7}
+
+/* ===== CTA BANNER ===== */
+.cta-banner{padding:80px 0;background:var(--wine-dark);color:var(--white);text-align:center;position:relative;overflow:hidden}
+.cta-banner::before{content:'';position:absolute;inset:0;background:url('https://images.pexels.com/photos/6003567/pexels-photo-6003567.jpeg?auto=compress&cs=tinysrgb&w=1920&h=600&dpr=1') center/cover no-repeat;opacity:.12}
+.cta-banner .container{position:relative;z-index:1}
+.cta-banner h2{color:var(--white);margin-bottom:12px}
+.cta-banner p{color:rgba(255,255,255,.75);margin-bottom:32px;max-width:550px;margin-left:auto;margin-right:auto}
+.cta-actions{display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.cta-primary{background:var(--gold);color:var(--text-dark);padding:14px 32px;border-radius:var(--radius);font-weight:600;font-size:var(--text-base);transition:all .2s;white-space:normal;max-width:90%}
+.cta-primary:hover{background:var(--gold-light)}
+.cta-secondary{border:1.5px solid rgba(255,255,255,.5);color:var(--white);padding:14px 32px;border-radius:var(--radius);font-weight:600;font-size:var(--text-base);transition:all .2s;white-space:normal;max-width:90%}
+.cta-secondary:hover{background:rgba(255,255,255,.1)}
+
+/* ===== FOOTER ===== */
+footer{padding:60px 0 32px;background:var(--text-dark);color:rgba(255,255,255,.7)}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:48px;margin-bottom:48px}
+.footer-brand{font-family:var(--font-heading);font-size:var(--text-2xl);font-weight:600;color:var(--white);margin-bottom:12px}
+.footer-desc{font-size:var(--text-sm);line-height:1.7;margin-bottom:16px}
+.footer-social{display:flex;gap:12px}
+.footer-social a{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.08);display:flex;align-items:center;justify-content:center;transition:background .2s}
+.footer-social a:hover{background:var(--wine)}
+.footer-social svg{width:18px;height:18px;fill:rgba(255,255,255,.8)}
+.footer-col h4{font-size:var(--text-sm);font-weight:700;text-transform:uppercase;letter-spacing:.1em;color:var(--white);margin-bottom:16px}
+.footer-col a{display:block;font-size:var(--text-sm);color:rgba(255,255,255,.6);padding:4px 0;transition:color .2s}
+.footer-col a:hover{color:var(--white)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.08);padding-top:24px;text-align:center;font-size:var(--text-xs);color:rgba(255,255,255,.4)}
+@media(max-width:768px){.footer-grid{grid-template-columns:1fr;gap:32px}}
+
+/* ===== MOBILE STICKY ===== */
+.mobile-sticky{display:none;position:fixed;bottom:0;left:0;right:0;z-index:90;background:var(--wine-dark);padding:12px 16px;gap:10px}
+.mobile-sticky a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:12px;border-radius:8px;font-weight:600;font-size:var(--text-sm);white-space:normal;max-width:50%}
+.mobile-sticky .ms-call{background:var(--gold);color:var(--text-dark)}
+.mobile-sticky .ms-dir{background:rgba(255,255,255,.1);color:var(--white)}
+.mobile-sticky svg{width:18px;height:18px;flex-shrink:0}
+@media(max-width:768px){
+  .mobile-sticky{display:flex}
+  body{padding-bottom:72px}
+}
+
+/* ===== POPUPS ===== */
+.popup-overlay{display:none;position:fixed;inset:0;z-index:200;background:rgba(30,24,32,.5);align-items:center;justify-content:center}
+.popup-overlay.active{display:flex}
+.popup{background:var(--white);border-radius:var(--radius);padding:40px;max-width:440px;width:90%;position:relative;text-align:center}
+.popup-close{position:absolute;top:12px;right:16px;background:none;border:none;font-size:24px;cursor:pointer;color:var(--text-muted)}
+.popup h3{margin-bottom:8px}
+.popup p{color:var(--text-muted);font-size:var(--text-sm);margin-bottom:20px}
+.popup-btn{display:inline-block;background:var(--wine);color:var(--white);padding:12px 28px;border-radius:var(--radius);font-weight:600;font-size:var(--text-sm);transition:background .2s}
+.popup-btn:hover{background:var(--wine-light)}
+
+/* ===== UTILITIES ===== */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+<div class="nav-inner">
+  <a href="#" class="nav-logo">Barton & Williams</a>
+  <div class="nav-links" id="navLinks">
+    <a href="#classes">Classes</a>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#hours">Location</a>
+    <a href="#faq">FAQ</a>
+    <a href="tel:5407201801" class="nav-phone">(540) 720-1801</a>
+    <a href="#contact" class="nav-cta">Register Now</a>
+  </div>
+  <button class="nav-mobile-toggle" id="navToggle" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </button>
+</div>
+</nav>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="hero">
+<div class="hero-video-container">
+  <canvas id="heroCanvas"></canvas>
+  <video id="heroVideo" muted loop playsinline preload="auto" style="display:none"></video>
+</div>
+<div class="hero-overlay"></div>
+<div class="hero-content">
+  <div class="hero-badge">Stafford County's Longest-Running Dance Studio</div>
+  <h1>Barton & Williams</h1>
+  <div class="hero-subtitle">School of Dance</div>
+  <a href="mailto:bwdance@verizon.net?subject=Class%20Registration%20Inquiry" class="hero-cta">Register for Classes</a>
+</div>
+</section>
+
+<!-- CLASSES -->
+<section class="classes" id="classes">
+<div class="container">
+  <div class="classes-header">
+    <span class="section-label">Our Classes</span>
+    <h2>Dance Styles for Every Age & Level</h2>
+    <p>From creative movement for preschoolers to pre-professional training, we offer classes for dancers ages 3 and up.</p>
+  </div>
+  <div class="classes-grid">
+
+    <div class="class-card">
+      <div class="class-card-img">
+        <img src="https://images.pexels.com/photos/6003567/pexels-photo-6003567.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&dpr=1" alt="Ballet class" loading="lazy" width="600" height="400">
+      </div>
+      <div class="class-card-body">
+        <h3>Ballet & Pointe</h3>
+        <p>Classical technique from beginner through pre-professional levels. Pointe classes for advanced dancers.</p>
+        <div class="class-card-price">Contact for Rates</div>
+      </div>
+    </div>
+
+    <div class="class-card">
+      <div class="class-card-img">
+        <img src="https://images.pexels.com/photos/5044461/pexels-photo-5044461.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&dpr=1" alt="Jazz dance class" loading="lazy" width="600" height="400">
+      </div>
+      <div class="class-card-body">
+        <h3>Jazz</h3>
+        <p>High-energy classes combining sharp movements, turns, and leaps for all levels.</p>
+        <div class="class-card-price">Contact for Rates</div>
+      </div>
+    </div>
+
+    <div class="class-card">
+      <div class="class-card-img">
+        <img src="https://images.pexels.com/photos/1701202/pexels-photo-1701202.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&dpr=1" alt="Hip hop dance class" loading="lazy" width="600" height="400">
+      </div>
+      <div class="class-card-body">
+        <h3>Hip Hop</h3>
+        <p>Street-style choreography with current music for kids and teens who love to groove.</p>
+        <div class="class-card-price">Contact for Rates</div>
+      </div>
+    </div>
+
+    <div class="class-card">
+      <div class="class-card-img">
+        <img src="https://images.pexels.com/photos/2188012/pexels-photo-2188012.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&dpr=1" alt="Contemporary and lyrical dance" loading="lazy" width="600" height="400">
+      </div>
+      <div class="class-card-body">
+        <h3>Contemporary & Lyrical</h3>
+        <p>Expressive movement blending ballet and modern technique with emotional storytelling.</p>
+        <div class="class-card-price">Contact for Rates</div>
+      </div>
+    </div>
+
+    <div class="class-card">
+      <div class="class-card-img">
+        <img src="https://images.pexels.com/photos/5044477/pexels-photo-5044477.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&dpr=1" alt="Tap dance class" loading="lazy" width="600" height="400">
+      </div>
+      <div class="class-card-body">
+        <h3>Tap</h3>
+        <p>Rhythm and musicality training through classic and contemporary tap technique.</p>
+        <div class="class-card-price">Contact for Rates</div>
+      </div>
+    </div>
+
+    <div class="class-card">
+      <div class="class-card-img">
+        <img src="https://images.pexels.com/photos/4761792/pexels-photo-4761792.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&dpr=1" alt="Tumbling and acrobatics class" loading="lazy" width="600" height="400">
+      </div>
+      <div class="class-card-body">
+        <h3>Tumbling</h3>
+        <p>Gymnastics-based skills including cartwheels, handsprings, and aerials for dancers.</p>
+        <div class="class-card-price">Contact for Rates</div>
+      </div>
+    </div>
+
+    <div class="class-card">
+      <div class="class-card-img">
+        <img src="https://images.pexels.com/photos/8613146/pexels-photo-8613146.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&dpr=1" alt="Preschool dance class" loading="lazy" width="600" height="400">
+      </div>
+      <div class="class-card-body">
+        <h3>Preschool Dance</h3>
+        <p>Creative movement and introductory hip hop for our youngest dancers, ages 3 and up.</p>
+        <div class="class-card-price">Contact for Rates</div>
+      </div>
+    </div>
+
+    <div class="class-card">
+      <div class="class-card-img">
+        <img src="https://images.pexels.com/photos/868483/pexels-photo-868483.jpeg?auto=compress&cs=tinysrgb&w=600&h=400&dpr=1" alt="Adult dance and yoga class" loading="lazy" width="600" height="400">
+      </div>
+      <div class="class-card-body">
+        <h3>Adult Classes</h3>
+        <p>Tap, yoga, and fitness classes designed for adults of all experience levels.</p>
+        <div class="class-card-price">Contact for Rates</div>
+      </div>
+    </div>
+
+  </div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+<div class="container">
+  <div class="about-grid">
+    <div class="about-img">
+      <img src="https://images.pexels.com/photos/4009626/pexels-photo-4009626.jpeg?auto=compress&cs=tinysrgb&w=800&h=600&dpr=1" alt="Dance instructor with students" loading="lazy" width="800" height="600">
+    </div>
+    <div class="about-text">
+      <span class="section-label">Our Story</span>
+      <h2>A Caring Home for Dance Since 1989</h2>
+      <p>Established in 1989 by <strong>Teresa Barton</strong> and <strong>Jan Williams</strong>, Barton & Williams School of Dance has been Stafford County's home for quality dance instruction for over 35 years. That makes us the longest-running dance studio in the county.</p>
+      <p>We have built a multi-faceted program for dancers of all ages and abilities, from creative movement preschoolers to pre-professional students. Our well-qualified staff participates in continuing education workshops and stays current with the latest dance trends.</p>
+      <p>More than a studio, B&W is a community. We have fostered deep connections between our staff, students, and families. Our annual production is not your typical dance recital. Complete with storyline characters, sets, and costumes, it is a professional-quality show that families remember for years.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- ALUMNI -->
+<section class="alumni" id="alumni">
+<div class="container">
+  <span class="section-label">Where They Dance Next</span>
+  <h2>Our Alumni Perform Worldwide</h2>
+  <p class="alumni-subtitle">B&W pre-professional dancers have gone on to study and perform with some of the most prestigious companies and programs in the world.</p>
+  <div class="alumni-logos">
+    <div class="alumni-item">
+      <div class="alumni-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg></div>
+      <span class="alumni-name">Joffrey Ballet</span>
+    </div>
+    <div class="alumni-item">
+      <div class="alumni-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg></div>
+      <span class="alumni-name">Dance Theatre of Harlem</span>
+    </div>
+    <div class="alumni-item">
+      <div class="alumni-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg></div>
+      <span class="alumni-name">Kirov Ballet</span>
+    </div>
+    <div class="alumni-item">
+      <div class="alumni-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg></div>
+      <span class="alumni-name">Kennedy Center</span>
+    </div>
+    <div class="alumni-item">
+      <div class="alumni-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg></div>
+      <span class="alumni-name">Broadway</span>
+    </div>
+    <div class="alumni-item">
+      <div class="alumni-icon"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg></div>
+      <span class="alumni-name">Film & Television</span>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+<div class="container">
+  <div class="process-header">
+    <span class="section-label">Getting Started</span>
+    <h2>How to Join Our Dance Family</h2>
+    <p>Starting your dance journey is simple. Here is what the process looks like from your first visit to performance day.</p>
+  </div>
+  <div class="timeline" id="timeline">
+    <div class="timeline-line" id="timelineLine"></div>
+    <div class="timeline-item">
+      <div class="timeline-dot"><span>1</span></div>
+      <h3>Visit & Observe</h3>
+      <p>Come tour the studio and watch a class in action. See our instructors, meet our staff, and find the right fit for your dancer.</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"><span>2</span></div>
+      <h3>Choose Your Classes</h3>
+      <p>Our staff will help you select the right classes based on age, experience, and interest. We offer multiple class combinations.</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"><span>3</span></div>
+      <h3>Register & Get Started</h3>
+      <p>Complete registration ($60/student or $70/family), select your schedule, and your dancer is ready to begin.</p>
+    </div>
+    <div class="timeline-item">
+      <div class="timeline-dot"><span>4</span></div>
+      <h3>Watch Them Shine</h3>
+      <p>Throughout the year, your dancer grows in skill and confidence. The season culminates in our acclaimed annual production.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+<div class="container">
+  <div class="gallery-header">
+    <span class="section-label">Gallery</span>
+    <h2>The Art of Movement</h2>
+  </div>
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="https://images.pexels.com/photos/175658/pexels-photo-175658.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" alt="Ballet dancers performing on stage" loading="lazy" width="600" height="450">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.pexels.com/photos/2188018/pexels-photo-2188018.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" alt="Contemporary dance movement" loading="lazy" width="600" height="450">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.pexels.com/photos/3771838/pexels-photo-3771838.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" alt="Young dancers in class" loading="lazy" width="600" height="450">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.pexels.com/photos/1701194/pexels-photo-1701194.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" alt="Hip hop dance choreography" loading="lazy" width="600" height="450">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.pexels.com/photos/8613215/pexels-photo-8613215.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" alt="Ballet practice at the barre" loading="lazy" width="600" height="450">
+    </div>
+    <div class="gallery-item">
+      <img src="https://images.pexels.com/photos/4009627/pexels-photo-4009627.jpeg?auto=compress&cs=tinysrgb&w=600&h=450&dpr=1" alt="Dance instructor teaching" loading="lazy" width="600" height="450">
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+<div class="container">
+  <div class="reviews-header">
+    <span class="section-label">What Families Say</span>
+    <h2>Our Dance Family Speaks</h2>
+    <p>Real feedback from the families who have made B&W a part of their lives.</p>
+  </div>
+  <div class="reviews-grid">
+
+    <div class="review-card">
+      <div class="review-stars">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+      </div>
+      <p class="review-text">"My family came to this studio after we were recommended here by a friend and we could not be more pleased! The recital is put on like a full on PRODUCTION and the kids are trained in a very caring and professional environment. My kids don't compete but the competition numbers we have seen are absolutely breathtaking. It is definitely one of the highest quality and creative studios in the area."</p>
+      <div class="review-author">
+        <div class="review-avatar">Y</div>
+        <div>
+          <div class="review-name">Yelp Reviewer</div>
+          <div class="review-source">Yelp</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="review-card">
+      <div class="review-stars">
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+        <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>
+      </div>
+      <p class="review-text">"I'm so happy we have become a part of the Barton & Williams dance family. The parking lot can be a bit crowded between classes but it's well worth it when you see how beautiful their shows are. I just love watching her on stage!"</p>
+      <div class="review-author">
+        <div class="review-avatar">F</div>
+        <div>
+          <div class="review-name">B&W Dance Parent</div>
+          <div class="review-source">Facebook</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+  <div class="review-cta">
+    <a href="https://www.google.com/search?q=Barton+%26+Williams+School+of+Dance+Stafford+VA+reviews" target="_blank" rel="noopener">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 01-2.2 3.32v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.1z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg>
+      Leave Us a Review on Google
+    </a>
+  </div>
+</div>
+</section>
+
+<!-- HOURS & LOCATION -->
+<section class="hours" id="hours">
+<div class="container">
+  <div class="hours-grid">
+    <div class="hours-info">
+      <span class="section-label">Visit Us</span>
+      <h2>Hours & Location</h2>
+      <div class="hours-table" id="hoursTable">
+        <div class="hours-row" data-day="1"><span class="hours-day">Monday</span><span>4:00 PM - 9:30 PM</span></div>
+        <div class="hours-row" data-day="2"><span class="hours-day">Tuesday</span><span>4:00 PM - 9:30 PM</span></div>
+        <div class="hours-row" data-day="3"><span class="hours-day">Wednesday</span><span>4:00 PM - 9:30 PM</span></div>
+        <div class="hours-row" data-day="4"><span class="hours-day">Thursday</span><span>4:00 PM - 9:30 PM</span></div>
+        <div class="hours-row" data-day="5"><span class="hours-day">Friday</span><span>4:00 PM - 9:30 PM</span></div>
+        <div class="hours-row" data-day="6"><span class="hours-day">Saturday</span><span>9:00 AM - 7:30 PM</span></div>
+        <div class="hours-row" data-day="0"><span class="hours-day">Sunday</span><span>Closed</span></div>
+      </div>
+      <div class="hours-contact" id="contact">
+        <div class="hours-contact-item">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          <span>619 Garrisonville Road, Stafford, VA 22554</span>
+        </div>
+        <div class="hours-contact-item">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          <a href="tel:5407201801">(540) 720-1801</a>
+        </div>
+        <div class="hours-contact-item">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+          <a href="mailto:bwdance@verizon.net">bwdance@verizon.net</a>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="hours-map">
+        <iframe src="https://www.openstreetmap.org/export/embed.html?bbox=-77.447%2C38.470%2C-77.436%2C38.477&layer=mapnik&marker=38.473069%2C-77.441761" loading="lazy" title="Barton & Williams School of Dance location map"></iframe>
+      </div>
+      <a href="https://maps.google.com/?q=619+Garrisonville+Road+Stafford+VA+22554" target="_blank" rel="noopener" class="hours-map-link">Open in Google Maps</a>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section class="faq" id="faq">
+<div class="container">
+  <div class="faq-header">
+    <span class="section-label">Questions & Answers</span>
+    <h2>Frequently Asked Questions</h2>
+  </div>
+  <div class="faq-list">
+
+    <details class="faq-item">
+      <summary>What age can my child start dance classes?</summary>
+      <p>We accept students starting at age 3. Our preschool creative movement and hip hop classes are designed specifically for young dancers, introducing them to rhythm, coordination, and the joy of movement in a fun, supportive environment.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>How much does tuition cost?</summary>
+      <p>Tuition is a yearly fee broken into 10 equal monthly payments from August through May. There is a $60 registration fee per student ($70 per family). Contact us at (540) 720-1801 or bwdance@verizon.net for current class rates and schedules.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Do you offer classes for adults?</summary>
+      <p>Yes. We offer popular adult tap, yoga, and fitness classes for dancers of all experience levels. You do not need any prior dance training to join our adult classes.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>What is the B&W Company Dancers program?</summary>
+      <p>The B&W Company Dancers is our competition team for more experienced dancers. Annual auditions are held for students interested in performing and competing. Company dancers participate in regional competitions throughout the season.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>What should my child wear to class?</summary>
+      <p>Dress code varies by class style. Ballet typically requires a leotard, tights, and ballet shoes. Jazz and tap require appropriate shoes. Hip hop dancers wear comfortable athletic clothing and sneakers. We provide specific requirements upon registration.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Is there an annual recital?</summary>
+      <p>Yes. All students participate in our much-anticipated annual production, complete with storyline characters, sets, and costumes. It is a professional-quality show, not a typical dance recital. Costume fees ($75-$80 per class) and a recital fee ($95 per student) apply.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Can my child try a class before committing?</summary>
+      <p>We welcome families to visit the studio and observe classes in action. Contact us to schedule a visit and our staff will help you find the right classes based on your child's age, experience, and interests.</p>
+    </details>
+
+    <details class="faq-item">
+      <summary>Where have your alumni gone on to dance professionally?</summary>
+      <p>B&W alumni have studied with the Joffrey Ballet, Dance Theatre of Harlem, Kirov Ballet, and Kennedy Center dance programs. Many have gone on to perform professionally for dance companies, Broadway shows, cruise lines, and in feature films and television.</p>
+    </details>
+
+  </div>
+</div>
+</section>
+
+<!-- CTA BANNER -->
+<section class="cta-banner">
+<div class="container">
+  <h2>Start Your Dance Journey Today</h2>
+  <p>Join the families who have trusted B&W with their dancers for over 35 years. Registration is open for the upcoming season.</p>
+  <div class="cta-actions">
+    <a href="tel:5407201801" class="cta-primary">Call (540) 720-1801</a>
+    <a href="https://maps.google.com/?daddr=619+Garrisonville+Road+Stafford+VA+22554" target="_blank" rel="noopener" class="cta-secondary">Get Directions</a>
+  </div>
+</div>
+</section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+<div class="container">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-brand">Barton & Williams</div>
+      <p class="footer-desc">Stafford County's longest-running dance studio. Quality instruction in a caring atmosphere since 1989.</p>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/bartonandwilliams/" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/bartonandwilliams/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M16 4H8C5.79 4 4 5.79 4 8v8c0 2.21 1.79 4 4 4h8c2.21 0 4-1.79 4-4V8c0-2.21-1.79-4-4-4zm-4 11a3 3 0 110-6 3 3 0 010 6zm4.5-7.5a1 1 0 110-2 1 1 0 010 2z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Classes</h4>
+      <a href="#classes">Ballet & Pointe</a>
+      <a href="#classes">Jazz</a>
+      <a href="#classes">Hip Hop</a>
+      <a href="#classes">Contemporary</a>
+      <a href="#classes">Tap</a>
+      <a href="#classes">Tumbling</a>
+    </div>
+    <div class="footer-col">
+      <h4>Info</h4>
+      <a href="#about">About Us</a>
+      <a href="#hours">Hours & Location</a>
+      <a href="#faq">FAQ</a>
+      <a href="tel:5407201801">(540) 720-1801</a>
+      <a href="mailto:bwdance@verizon.net">Email Us</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    &copy; 2026 Barton & Williams School of Dance, Ltd. All rights reserved. 619 Garrisonville Road, Stafford, VA 22554.
+  </div>
+</div>
+</footer>
+
+<!-- MOBILE STICKY -->
+<div class="mobile-sticky">
+  <a href="tel:5407201801" class="ms-call">
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.15 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+    Call Now
+  </a>
+  <a href="https://maps.google.com/?daddr=619+Garrisonville+Road+Stafford+VA+22554" target="_blank" rel="noopener" class="ms-dir">
+    <svg aria-hidden="true" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+    Directions
+  </a>
+</div>
+
+<!-- EXIT INTENT POPUP -->
+<div class="popup-overlay" id="exitPopup">
+<div class="popup">
+  <button class="popup-close" onclick="document.getElementById('exitPopup').classList.remove('active')">&times;</button>
+  <h3>Before You Go</h3>
+  <p>Questions about classes or registration? Give us a call and our staff will help you find the perfect fit.</p>
+  <a href="tel:5407201801" class="popup-btn">Call (540) 720-1801</a>
+</div>
+</div>
+
+<script>
+(function(){
+  // Canvas Video Renderer
+  const canvas = document.getElementById('heroCanvas');
+  const ctx = canvas.getContext('2d');
+  const video = document.getElementById('heroVideo');
+  const isMobile = window.innerWidth < 768;
+  video.src = 'assets/' + (isMobile ? 'hero-mobile.mp4' : 'hero.mp4');
+
+  function resizeCanvas(){
+    canvas.width = canvas.offsetWidth * (window.devicePixelRatio > 1 ? 2 : 1);
+    canvas.height = canvas.offsetHeight * (window.devicePixelRatio > 1 ? 2 : 1);
+  }
+  resizeCanvas();
+  window.addEventListener('resize', resizeCanvas);
+
+  let animId;
+  function drawFrame(){
+    if(!video.paused && !video.ended){
+      ctx.drawImage(video, 0, 0, canvas.width, canvas.height);
+    }
+    animId = requestAnimationFrame(drawFrame);
+  }
+
+  video.addEventListener('loadeddata', function(){
+    video.play().then(function(){drawFrame()}).catch(function(){drawFrame()});
+  });
+  video.load();
+
+  document.addEventListener('visibilitychange', function(){
+    if(document.hidden){video.pause();cancelAnimationFrame(animId)}
+    else{video.play().catch(function(){});drawFrame()}
+  });
+
+  // Poster fallback
+  const heroSection = document.querySelector('.hero');
+  heroSection.style.backgroundImage = 'url(assets/poster.jpg)';
+  heroSection.style.backgroundSize = 'cover';
+  heroSection.style.backgroundPosition = 'center';
+
+  // Nav scroll
+  const nav = document.getElementById('nav');
+  const heroEl = document.getElementById('hero');
+  function checkNav(){
+    if(window.scrollY > heroEl.offsetHeight - 80){nav.classList.add('scrolled')}
+    else{nav.classList.remove('scrolled')}
+  }
+  window.addEventListener('scroll', checkNav, {passive:true});
+  checkNav();
+
+  // Mobile nav toggle
+  document.getElementById('navToggle').addEventListener('click', function(){
+    document.getElementById('navLinks').classList.toggle('open');
+  });
+  document.querySelectorAll('.nav-links a').forEach(function(a){
+    a.addEventListener('click', function(){document.getElementById('navLinks').classList.remove('open')});
+  });
+
+  // Highlight today's hours
+  var today = new Date().getDay();
+  document.querySelectorAll('.hours-row').forEach(function(row){
+    if(parseInt(row.dataset.day) === today) row.classList.add('today');
+  });
+
+  // Timeline scroll animation
+  var timeline = document.getElementById('timeline');
+  var timelineLine = document.getElementById('timelineLine');
+  var dots = timeline.querySelectorAll('.timeline-dot');
+  function animateTimeline(){
+    var rect = timeline.getBoundingClientRect();
+    var timelineTop = rect.top;
+    var timelineHeight = rect.height;
+    var windowH = window.innerHeight;
+    var scrollProgress = Math.min(1, Math.max(0, (windowH * 0.6 - timelineTop) / timelineHeight));
+    timelineLine.style.height = (scrollProgress * 100) + '%';
+    dots.forEach(function(dot){
+      var dotRect = dot.getBoundingClientRect();
+      if(dotRect.top < windowH * 0.65){dot.classList.add('active')}
+      else{dot.classList.remove('active')}
+    });
+  }
+  window.addEventListener('scroll', animateTimeline, {passive:true});
+  animateTimeline();
+
+  // Exit intent popup
+  var exitShown = false;
+  document.addEventListener('mouseleave', function(e){
+    if(e.clientY < 5 && !exitShown){
+      exitShown = true;
+      document.getElementById('exitPopup').classList.add('active');
+    }
+  });
+
+  // Scroll-depth popup (60%)
+  var scrollPopupShown = false;
+  window.addEventListener('scroll', function(){
+    if(scrollPopupShown) return;
+    var scrollPercent = (window.scrollY + window.innerHeight) / document.body.scrollHeight;
+    if(scrollPercent > 0.6){
+      scrollPopupShown = true;
+    }
+  }, {passive:true});
+
+  // Smooth scroll
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var target = document.querySelector(this.getAttribute('href'));
+      if(target){e.preventDefault();target.scrollIntoView({behavior:'smooth',block:'start'})}
+    });
+  });
+})();
+</script>
+
+<!-- Schema.org -->
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"DanceSchool",
+  "name":"Barton & Williams School of Dance, Ltd.",
+  "alternateName":"B&W Dance",
+  "url":"https://www.bartonandwilliams.com",
+  "telephone":"(540) 720-1801",
+  "email":"bwdance@verizon.net",
+  "address":{"@type":"PostalAddress","streetAddress":"619 Garrisonville Road","addressLocality":"Stafford","addressRegion":"VA","postalCode":"22554","addressCountry":"US"},
+  "geo":{"@type":"GeoCoordinates","latitude":38.473069,"longitude":-77.441761},
+  "openingHoursSpecification":[
+    {"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"16:00","closes":"21:30"},
+    {"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"09:00","closes":"19:30"}
+  ],
+  "foundingDate":"1989",
+  "founder":[{"@type":"Person","name":"Teresa Barton"},{"@type":"Person","name":"Jan Williams"}],
+  "description":"Stafford County's longest-running dance studio since 1989. Ballet, jazz, hip hop, contemporary, lyrical, tap, tumbling, yoga, and adult classes for ages 3 and up.",
+  "sameAs":["https://www.facebook.com/bartonandwilliams/","https://www.instagram.com/bartonandwilliams/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"What age can my child start dance classes?","acceptedAnswer":{"@type":"Answer","text":"We accept students starting at age 3. Our preschool creative movement and hip hop classes are designed specifically for young dancers."}},
+    {"@type":"Question","name":"How much does tuition cost?","acceptedAnswer":{"@type":"Answer","text":"Tuition is a yearly fee broken into 10 equal monthly payments from August through May. There is a $60 registration fee per student ($70 per family). Contact us at (540) 720-1801 for current class rates."}},
+    {"@type":"Question","name":"Do you offer classes for adults?","acceptedAnswer":{"@type":"Answer","text":"Yes. We offer adult tap, yoga, and fitness classes for all experience levels."}},
+    {"@type":"Question","name":"What is the B&W Company Dancers program?","acceptedAnswer":{"@type":"Answer","text":"The B&W Company Dancers is our competition team for experienced dancers. Annual auditions are held for students interested in performing and competing."}},
+    {"@type":"Question","name":"What should my child wear to class?","acceptedAnswer":{"@type":"Answer","text":"Dress code varies by class. Ballet requires a leotard, tights, and ballet shoes. Jazz and tap require appropriate shoes. Hip hop dancers wear comfortable athletic clothing and sneakers."}},
+    {"@type":"Question","name":"Is there an annual recital?","acceptedAnswer":{"@type":"Answer","text":"Yes. All students participate in our annual production, complete with storyline characters, sets, and costumes. Costume fees and a recital fee apply."}},
+    {"@type":"Question","name":"Can my child try a class before committing?","acceptedAnswer":{"@type":"Answer","text":"We welcome families to visit the studio and observe classes. Contact us to schedule a visit."}},
+    {"@type":"Question","name":"Where have your alumni gone on to dance professionally?","acceptedAnswer":{"@type":"Answer","text":"B&W alumni have studied with the Joffrey Ballet, Dance Theatre of Harlem, Kirov Ballet, and Kennedy Center. Many perform professionally on Broadway, cruise lines, and in film and television."}}
+  ]
+}
+</script>
+</body>
+</html>
